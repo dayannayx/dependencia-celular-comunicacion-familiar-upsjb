@@ -57,6 +57,4 @@ Universidad Privada San Juan Bautista
 Facultad de Ciencias de la Salud  
 Escuela Profesional de Enfermería  
 Filial Ica – 2026-2
-```[cite: 4]
 
-Cuando termines de pegarlo, solo guarda o haz *commit* de los cambios y quedará listo[cite: 3].
